@@ -1,0 +1,19 @@
+/* Modern SaaS Dashboard Theme */
+:root {
+    --primary-color: #222;
+    --secondary-color: #444;
+    --accent-color: #222;
+    --sidebar-bg: #fff;
+    --sidebar-active: #222;
+    --success-color: #4caf50;
+    --error-color: #f44336;
+    --warning-color: #ff9800;
+    --text-color: #111;
+    --text-light: #fff;
+    --bg-color: #fff;
+    --card-bg: #fff;
+    --shadow: 0 4px 16px rgba(0,0,0,0.08);
+    --border-radius: 22px;
+    --transition: all 0.3s cubic-bezier(.4,2,.3,1);
+}
+...existing code...
